@@ -1,6 +1,6 @@
 # Texas Law Jobs
 
-**138 open roles at 41 employers** · updated December 18, 2026
+**141 open roles at 42 employers** · updated December 18, 2026
 
 Every open legal role in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
@@ -12,20 +12,21 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
+| [Nachawati Law](https://www.bellavego.com/firms/nachawati-law?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Attorney | Dallas | 0-2 yrs | 2026-12-18 |
+| [Nachawati Law](https://www.bellavego.com/firms/nachawati-law?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Attorney | Dallas | 0-2 yrs | 2026-12-18 |
 | DISCO | Head of Go-To-Market, DISCO Unified Litigation Solution | Austin | 10+ yrs | 2026-12-17 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Business Immigration Attorney (Associate) | Austin | 2+ yrs | 2026-12-17 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Staff Attorney | Richardson | 0-2 yrs | 2026-12-17 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Client Immigration Representative II | Richardson | 0-2 yrs | 2026-12-17 |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate Attorney - Construction Defect | Houston | 2+ yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate Attorney - Construction Defect | Dallas | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Attorney - Medical Malpractice - Dallas | Dallas | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Assistant | Dallas | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Attorney - General Liability | Dallas | 0-2 yrs | 2026-12-17 |
 | [Winstead](https://www.bellavego.com/firms/winstead?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Dallas Real Estate Development & Investments (Leasing) Associate | Dallas | 1+ yr | 2026-12-17 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Case Assistant - Patent Litigation | Austin | 1+ yr | 2026-12-16 |
-| [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate, Capital Markets | Houston | 2+ yrs | 2026-12-16 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Immigration Consultant (Experienced) | Richardson | 0-2 yrs | 2026-12-16 |
+| [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate, Capital Markets | Houston | 2+ yrs | 2026-12-16 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate, M&A | Houston | 2+ yrs | 2026-12-16 |
-| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Operations Support Analyst - Subpoena | Plano | 0-2 yrs | 2026-12-15 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Mass Tort Litigation Attorney | Houston | 2+ yrs | 2026-12-15 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Staff Attorney | Richardson | 0-2 yrs | 2026-12-15 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Business Immigration Attorney (Associate) | Richardson | 2+ yrs | 2026-12-15 |
@@ -33,6 +34,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Compliance - Richardson - Associate, Financial Crime Controls - 10413214 | Richardson | 2+ yrs | 2026-12-15 |
 | [Baker Donelson](https://www.bellavego.com/firms/baker-donelson?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Associate - Houston (#867) | Houston | 3+ yrs | 2026-12-15 |
 | [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Consumer Financial Services Career Associate - Houston | Houston | 5+ yrs | 2026-12-15 |
+| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Operations Support Analyst - Subpoena | Plano | 0-2 yrs | 2026-12-15 |
 | [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Operations Support Analyst - Subpoena | Plano | 0-2 yrs | 2026-12-15 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Executive Assistant | Dallas | 0-2 yrs | 2026-12-14 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Executive Assistant | Austin | 0-2 yrs | 2026-12-14 |
@@ -83,7 +85,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Operations Coordinator (Labor & Employment practice) | College Station | 0-2 yrs | 2026-12-08 |
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | IP Docketing Supervisor | Dallas | 0-2 yrs | 2026-12-08 |
 | [Johnson Law Group](https://www.bellavego.com/firms/johnson-law-group?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Paralegal, Mass Tort | Houston | 3+ yrs | 2026-12-08 |
-| Nachawati Law | Plaintiff’s Litigation - 2027 Summer Associate Internship Program | Dallas | 2L | 2026-12-08 |
+| [Nachawati Law](https://www.bellavego.com/firms/nachawati-law?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Plaintiff’s Litigation - 2027 Summer Associate Internship Program | Dallas | 2L | 2026-12-08 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Secretary | Dallas | 4+ yrs | 2026-12-08 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Secretary | Houston | 0-2 yrs | 2026-12-08 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Employment Law Paralegal | Houston | 3+ yrs | 2026-12-08 |
@@ -92,7 +94,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Global Financial Crimes - AML Advisory, AVP | Irving +more | 3+ yrs | 2026-12-07 |
 | [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Global Financial Crimes Data Testing Lead Officer | Dallas | 3+ yrs | 2026-12-07 |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Principal (Labor & Employment practice) | College Station +more | 5+ yrs | 2026-12-06 |
-| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Administrative Specialist - Labor & Employment | Dallas | 0-2 yrs | 2026-12-05 |
+| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Administrative Specialist - Labor & Employment | Dallas | 7+ yrs | 2026-12-04 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Immigration Consultant (Experienced) | Richardson | 0-2 yrs | 2026-12-04 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Immigration Consultant (Experienced) | Richardson | 0-2 yrs | 2026-12-04 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Immigration Consultant (Entry Level) | Richardson | 0-2 yrs | 2026-12-04 |
@@ -112,17 +114,17 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate Attorney - Canadian Business Immigration | Houston | 2+ yrs | 2026-12-02 |
 | [Welltower](https://www.bellavego.com/firms/welltower?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Contract Analyst II, Capital Projects | Frisco | 0-2 yrs | 2026-12-02 |
 | Bracewell | Paralegal - Real Estate Special Situations - New York or Dallas | Dallas | 5+ yrs | 2026-12-02 |
-| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Compliance Officer, VP Broker Dealer | Dallas | 7+ yrs | 2026-12-01 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Litigation Paralegal | Houston | 4+ yrs | 2026-12-01 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Immigration Consultant (Experienced) | Austin | 0-2 yrs | 2026-12-01 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/1l-summer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | 1L Summer Associate | Dallas | 1L | 2026-12-01 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | 2L Summer Associate | Dallas | 2L | 2026-12-01 |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Compliance Officer, VP Broker Dealer | Dallas | 7+ yrs | 2026-11-30 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Immigration Consultant (Experienced) | Richardson | 0-2 yrs | 2026-11-30 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Debt Finance Associate | Dallas | 3+ yrs | 2026-11-30 |
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Global AML Advisory, Digital Asset Client Advisory | Irving | 4+ yrs | 2026-11-30 |
 | [Wilson Elser](https://www.bellavego.com/firms/wilson-elser?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Legal Administrative Assistant | Dallas | 4+ yrs | 2026-11-29 |
 | [Clifford Chance](https://www.bellavego.com/firms/clifford-chance/1l-summer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | 2027 Houston 1L Summer Law Clerk and Chris Morvillo Scholarship | Houston | 1L | 2026-11-27 |
-| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Loan Operations - Funding & Flood Compliance Analyst | Richardson | 0-2 yrs | 2026-11-26 |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Loan Operations - Funding & Flood Compliance Analyst | Richardson | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Personal Injury Pre-Suit Attorney | Houston | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Workers' Compensation Attorney | Houston | 3+ yrs | 2026-11-25 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Assistant General Counsel - Auto Legal - Vice President | Plano | 5+ yrs | 2026-11-25 |
@@ -136,6 +138,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Healthcare Litigation Attorneys | Houston | 2+ yrs | 2026-11-19 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Healthcare Litigation Attorneys | Dallas | 2+ yrs | 2026-11-19 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Healthcare Litigation Attorneys | Austin | 2+ yrs | 2026-11-19 |
+| [Ankura](https://www.bellavego.com/firms/ankura?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | University Associate, Risk Advisory, eDiscovery | Dallas | 2026 FT Grad | 2026-11-18 |
 | [Federal Reserve Bank of New York](https://www.bellavego.com/firms/federal-reserve-bank-of-new-york/2027-summer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | 2027 Intern - PhD Dissertation Fellow | Dallas | 2027 Summer Intern | 2026-11-18 |
 | [Winstead](https://www.bellavego.com/firms/winstead?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | IP Litigation 2L Summer Associate- Austin or Dallas | Dallas | 2L | 2026-11-18 |
 | [Katten](https://www.bellavego.com/firms/katten/1l-summer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | 2027 1L/2028 2L Summer Associate (Dallas) | Dallas | 1L | 2026-11-09 |
