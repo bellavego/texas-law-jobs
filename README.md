@@ -1,6 +1,6 @@
 # Texas Law Jobs
 
-**138 open roles at 41 employers** · updated December 17, 2026
+**138 open roles at 41 employers** · updated December 18, 2026
 
 Every open legal role in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
@@ -180,6 +180,11 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [New York Law Jobs](../../../nyc-law-jobs)
 - [California Law Jobs](../../../california-law-jobs)
 - [Washington DC Law Jobs](../../../dc-law-jobs)
+- [Private Equity Jobs](../../../private-equity-jobs)
+- [Private Credit and Direct Lending Jobs](../../../private-credit-jobs)
+- [Sales and Trading Jobs](../../../sales-and-trading-jobs)
+- [In-House Legal and General Counsel Jobs](../../../in-house-legal-jobs)
+- [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Chicago Law Jobs](../../../chicago-law-jobs)
 
 ---
