@@ -1,6 +1,6 @@
 # Texas Law Jobs
 
-**196 open roles at 62 employers** · updated December 22, 2026
+**196 open roles at 62 employers** · updated December 23, 2026
 
 Every open legal role in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
