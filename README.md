@@ -1,6 +1,6 @@
 # Texas Law Jobs
 
-**194 open roles at 64 employers** · updated December 23, 2026
+**194 open roles at 64 employers** · updated December 24, 2026
 
 Every open legal role in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Professional Alternatives (19), Lewis Brisbois (13), Morgan Stanley (9), DLA Piper (8), Energy Transfer (7), Scotiabank (7), Salinas Trial Law (6), Morgan and Morgan (6)
 
-**31 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs).
+**21 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -50,16 +50,16 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Associate Director, US Legal Counsel, Employment | Dallas | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
 | *Members only* | Plaintiff Personal Injury Attorney | Houston | 10+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=plaintiff-side-contingency&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
 | *Members only* | Paralegal - Plaintiff | Houston | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Compliance Officer, VP Broker Dealer | Dallas | 7+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Financial Crimes Compliance Investigator | Richardson | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Intellectual Property Associate (Mid-Level) | Dallas | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=patent-ip-litigation&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Paralegal - Litigation | Houston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Paralegal | Houston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Docket Clerk - San Antonio | San Antonio | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Case Manager - Houston | Houston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Paralegal | Houston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Paralegal - Bilingual | Houston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
-| *Members only* | Paralegal - Houston | Houston | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Compliance Officer, VP Broker Dealer | Dallas | 7+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/texas-capital-compliance-officer-vp-broker-dealer-a0501d5?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Financial Crimes Compliance Investigator | Richardson | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/texas-capital-financial-crimes-compliance-investigator-6e42eaa?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [McKool Smith](https://www.bellavego.com/firms/mckool-smith?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Intellectual Property Associate (Mid-Level) | Dallas | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/mckool-smith-intellectual-property-associate-mid-level-86ec5be?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Paralegal - Litigation | Houston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-paralegal-litigation-185a0a3?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Paralegal | Houston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-paralegal-23080a8?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Docket Clerk - San Antonio | San Antonio | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-docket-clerk-san-antonio-0b361e2?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Case Manager - Houston | Houston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-case-manager-houston-b4c6fa7?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Paralegal | Houston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-paralegal-fa924da?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Paralegal - Bilingual | Houston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-paralegal-bilingual-d7221b5?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
+| [Professional Alternatives](https://www.bellavego.com/firms/professional-alternatives?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Paralegal - Houston | Houston | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/professional-alternatives-paralegal-houston-00c2511?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
 | [Energy Transfer](https://www.bellavego.com/firms/energy-transfer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | IT Legal Counsel | Houston | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/energy-transfer-it-legal-counsel-e2c2c97?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
 | [Energy Transfer](https://www.bellavego.com/firms/energy-transfer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate Contract Administrator | Dallas | 2+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/energy-transfer-associate-contract-administrator-ed0d745?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
 | [Energy Transfer](https://www.bellavego.com/firms/energy-transfer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) | Associate Contract Administrator | Dallas | 2+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/energy-transfer-associate-contract-administrator-07e2bbd?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs) |
@@ -226,7 +226,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
