@@ -2,7 +2,7 @@
 
 Legal roles in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
-**237 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
+**237 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
