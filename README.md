@@ -4,6 +4,8 @@ Legal roles in Dallas, Houston, Austin and San Antonio: associates, paralegals, 
 
 **237 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
 **Closing in the next 14 days (1 job)**
@@ -19,7 +21,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (6
 - [Life & Annuity Compliance Director](https://www.bellavego.com/jobs/national-life-group-life-annuity-compliance-director-2a0d491?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · National Life Group · Addison, TX +1 · posted Dec 25
 - [Senior Counsel](https://www.bellavego.com/jobs/tyson-and-mendes-senior-counsel-42bb524?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Tyson and Mendes · San Antonio, TX · posted Dec 24
 
-**Members can open 6 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-6). 7-day trial, card needed, then $17 a month.
+**A free account opens 6 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-6). Sign in with Google, no card.
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -288,16 +290,16 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 ## New in the last 3 days (6)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Attorney | Dallas, TX | 3+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=2a3b5cf&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
-| Vice President, Community Lending Loan Closing Specialist | Dallas, TX +1 | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=5d81e7b&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
-| Trial Partner | Dallas, TX | 10+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/plaintiff-side-contingency?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=84e15cc&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
-| Compliance Officer, Vice President | Richardson, TX +1 | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=c0d3ff7&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
-| Bank Secrecy Act / Anti-Money Laundering Compliance Officer | San Antonio, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=d71fa92&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
-| Legal Assistant | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=5e2ffdc&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
+| Attorney | Dallas, TX | 3+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=2a3b5cf&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
+| Vice President, Community Lending Loan Closing Specialist | Dallas, TX +1 | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5d81e7b&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
+| Trial Partner | Dallas, TX | 10+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/plaintiff-side-contingency?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=84e15cc&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
+| Compliance Officer, Vice President | Richardson, TX +1 | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=c0d3ff7&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
+| Bank Secrecy Act / Anti-Money Laundering Compliance Officer | San Antonio, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d71fa92&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
+| Legal Assistant | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5e2ffdc&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -311,7 +313,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
