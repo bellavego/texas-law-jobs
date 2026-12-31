@@ -2,26 +2,27 @@
 
 Legal roles in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
-**242 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
+**242 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 3 newest roles here now ([titles](#new-in-the-last-3-days-3)).
 
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
-
-**Closing in the next 14 days (1 job)**
+**Closing in the next 31 days (8 jobs)**
 
 - **Dec 31** · [2027 1L Summer Associate Program](https://www.bellavego.com/jobs/chamberlain-hrdlicka-2027-1l-summer-associate-program-dea9ea0?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-closing) · Chamberlain Hrdlicka · Houston, TX +2
+- **Jan 16** · [Associate - Injury Litigation](https://www.bellavego.com/jobs/kane-russell-coleman-logan-associate-injury-litigation-0253114?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-closing) · Kane Russell Coleman Logan · Dallas, TX
+- **Jan 22** · [Senior Counsel](https://www.bellavego.com/jobs/energy-transfer-senior-counsel-57ba879?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-closing) · Energy Transfer · Houston, TX · [2 more at Energy Transfer](https://www.bellavego.com/firms/energy-transfer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing-more)
+- **Jan 31** · [2027 1L and 2028 2L Summer Associate - Austin](https://www.bellavego.com/jobs/o-melveny-and-myers-2027-1l-and-2028-2l-summer-associate-austin-78c95df?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-closing) · O'Melveny and Myers · Austin, TX · [2 more at O'Melveny and Myers](https://www.bellavego.com/firms/o-melveny-and-myers/1l-summer?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Newest free jobs**
 
 - [Trial Partner](https://www.bellavego.com/jobs/nachawati-law-trial-partner-84e15cc?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Nachawati Law · Dallas, TX · posted Dec 28
 - [Compliance Officer, Vice President](https://www.bellavego.com/jobs/texas-capital-compliance-officer-vice-president-c0d3ff7?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Texas Capital · Richardson, TX +1 · posted Dec 28
 - [Bank Secrecy Act / Anti-Money Laundering Compliance Officer](https://www.bellavego.com/jobs/guidehouse-bank-secrecy-act-anti-money-laundering-compliance-officer-d71fa92?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Guidehouse · San Antonio, TX · posted Dec 28
-- [Legal Assistant](https://www.bellavego.com/jobs/addison-group-legal-assistant-5e2ffdc?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Addison Group · Dallas, TX · posted Dec 28
-- [Summer 2027 Judicial Internship](https://www.bellavego.com/jobs/texas-fourteenth-court-of-appeals-summer-2027-judicial-internship-617ae74?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Texas Fourteenth Court of Appeals · Houston, TX · posted Dec 26
-
-**A free account opens 3 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). Sign in with Google, no card.
+- [Legal Assistant](https://www.bellavego.com/jobs/addison-group-legal-assistant-5e2ffdc?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Addison Group · Dallas, TX · $75K-$85K a year · posted Dec 28
+- [Summer 2027 Judicial Internship](https://www.bellavego.com/jobs/texas-fourteenth-court-of-appeals-summer-2027-judicial-internship-617ae74?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Texas Fourteenth Court of Appeals · Houston, TX · unpaid · posted Dec 26
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -29,20 +30,20 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (3
 
 **Employers with the most open roles:** Lewis Brisbois (12), Morgan Stanley (10), DLA Piper (7), Scotiabank (7), Energy Transfer (6), Salinas Trial Law (6). 90 postings state pay and 22 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Jan 16 | Kane Russell Coleman Logan | [Associate - Injury Litigation](https://www.bellavego.com/jobs/kane-russell-coleman-logan-associate-injury-litigation-0253114?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
-| Jan 22 | Energy Transfer | [Senior Counsel](https://www.bellavego.com/jobs/energy-transfer-senior-counsel-57ba879?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing)<br>[Senior Counsel - Litigation](https://www.bellavego.com/jobs/energy-transfer-senior-counsel-litigation-aeb42a4?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing)<br>[Sr Counsel](https://www.bellavego.com/jobs/energy-transfer-sr-counsel-47315b3?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
-| Jan 31 | O'Melveny and Myers | [2027 1L and 2028 2L Summer Associate - Austin](https://www.bellavego.com/jobs/o-melveny-and-myers-2027-1l-and-2028-2l-summer-associate-austin-78c95df?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing)<br>[2027 1L and 2028 2L Summer Associate - Dallas](https://www.bellavego.com/jobs/o-melveny-and-myers-2027-1l-and-2028-2l-summer-associate-dallas-d27d5a0?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing)<br>[2027 1L and 2028 2L Summer Associate - Houston](https://www.bellavego.com/jobs/o-melveny-and-myers-2027-1l-and-2028-2l-summer-associate-houston-59cc187?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
 | Feb 1 | Nachawati Law | [Plaintiff’s Litigation - 2027 Summer Associate Internship Program](https://www.bellavego.com/jobs/nachawati-law-plaintiff-s-litigation-2027-summer-associate-internship-program-5d82a8f?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
 | Feb 26 | Vorys | [2027 Scientific Advisor and Patent Agent (SAPA) Intern](https://www.bellavego.com/jobs/vorys-2027-scientific-advisor-and-patent-agent-sapa-intern-a1f9fef?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
 | Feb 28 | Morrison Foerster | [2027 1L + 2028 2L Two-Summer Patent Program for Patent Litigation](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-two-summer-patent-program-for-patent-litigation-af7aeb1?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing)<br>[2027 1L + 2028 2L Summer Associate - Austin](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-summer-associate-austin-5bc2106?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing)<br>[2027 1L + 2028 2L Keith Wetmore Fellowship for Excellence, Diversity, and…](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-keith-wetmore-fellowship-for-excellence-diversity-and-276241b?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
 | Mar 1 | Federal Reserve Bank of New York | [2027 Intern - PhD Dissertation Fellow](https://www.bellavego.com/jobs/federal-reserve-bank-of-new-york-2027-intern-phd-dissertation-fellow-770ded1?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
 | Mar 1 | Haynes Boone | [2027 1L Summer Associate](https://www.bellavego.com/jobs/haynes-boone-2027-1l-summer-associate-cb3bf84?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
+| Mar 1 | Winstead | [IP Litigation 2L Summer Associate- Austin or Dallas](https://www.bellavego.com/jobs/winstead-ip-litigation-2l-summer-associate-austin-or-dallas-5e30524?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
+| Mar 3 | Chamberlain Hrdlicka | [Tax Controversy & Litigation Paralegal](https://www.bellavego.com/jobs/chamberlain-hrdlicka-tax-controversy-litigation-paralegal-5813245?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
+| Apr 9 | Winstead | [Austin Business Litigation Associate](https://www.bellavego.com/jobs/winstead-austin-business-litigation-associate-329d144?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.deadlines).
 
@@ -334,4 +335,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/texas-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/texas-law-jobs/issues/new).
