@@ -2,7 +2,7 @@
 
 Legal roles in Dallas, Houston, Austin and San Antonio: associates, paralegals, legal assistants and in-house counsel.
 
-**242 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
+**242 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/texas?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 3 newest roles here now ([titles](#new-in-the-last-3-days-3)).
 
@@ -24,12 +24,6 @@ Jump to: [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 - [Summer 2027 Judicial Internship](https://www.bellavego.com/jobs/texas-fourteenth-court-of-appeals-summer-2027-judicial-internship-617ae74?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.top-free) · Texas Fourteenth Court of Appeals · Houston, TX · unpaid · posted Dec 26
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
-
-**269 open postings from 98 employers on our board** (245 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Lewis Brisbois (12), Morgan Stanley (10), DLA Piper (7), Scotiabank (7), Energy Transfer (6), Salinas Trial Law (6). 90 postings state pay and 21 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -303,9 +297,17 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Senior Legal Operations Manager | Dallas, TX | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=bf65399&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
 | Vice President, Community Lending Loan Closing Specialist | Dallas, TX +1 | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5d81e7b&utm_source=github&utm_medium=list&utm_campaign=texas-law-jobs&utm_content=texas-law-jobs.locked-trial) |
 
+## This list in numbers
+
+**269 open postings from 98 employers on our board** (245 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Lewis Brisbois (12), Morgan Stanley (10), DLA Piper (7), Scotiabank (7), Energy Transfer (6), Salinas Trial Law (6). 90 postings state pay and 21 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/texas-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
